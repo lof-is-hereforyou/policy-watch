@@ -103,8 +103,9 @@ def collect(today, now, env=os.environ):
             continue
         if s.get("every_hours"):
             st["last_try"] = now
+        ctx = {"key": key, "today": today, "since": sources.since(s, state, today)}
         try:
-            found = s["run"]({"key": key, "today": today, "since": sources.since(s, state, today)})
+            found = s["run"](ctx)
         except sources.SourceError as e:
             st.update(ok=False, note=str(e), fails=st.get("fails", 0) + 1)
         except Exception as e:  # noqa: BLE001 - one broken source must not stop the others
@@ -112,6 +113,9 @@ def collect(today, now, env=os.environ):
         else:
             notes += merge(items, found, model, fixes, cited, today)
             st.update(ok=True, note=None, last_ok=now, fails=0)
+            if ctx.get("read"):
+                st["read"] = ctx["read"]
+                print(f"{s['id']}: {ctx['read']}")
             print(f"{s['id']}: {len(found)} relevant items")
             continue
         print(f"{s['id']}: FAILED. {st['note']}")

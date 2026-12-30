@@ -99,8 +99,18 @@ def parse_legiscan(doc, today):
     return out
 
 
+def session_read(doc):
+    """Which session LegiScan sent and how many bills, so an empty result can be explained."""
+    ml = doc.get("masterlist") or {}
+    ses = ml.get("session") or {}
+    return f"{clean(ses.get('session_name')) or 'Unnamed session'} ({ses.get('year_start')}): {len(ml) - ('session' in ml)} bills read"
+
+
 def legiscan(ctx):
-    return parse_legiscan(get_json("https://api.legiscan.com/", {"key": ctx["key"], "op": "getMasterList", "state": "AL"}), ctx["today"])
+    doc = get_json("https://api.legiscan.com/", {"key": ctx["key"], "op": "getMasterList", "state": "AL"})
+    found = parse_legiscan(doc, ctx["today"])
+    ctx["read"] = session_read(doc)
+    return found
 
 
 # ------------------------------------------------------------------ Congress

@@ -28,6 +28,9 @@ class Sources(unittest.TestCase):
         got = sources.parse_legiscan(js("legiscan_made_up.json"), date(2028, 1, 5))
         self.assertEqual({i["status"] for i in got}, {"Enacted", "Adopted"})
 
+    def test_session_read(self):
+        self.assertEqual(sources.session_read(js("legiscan_made_up.json")), "2027 Regular Session (2027): 5 bills read")
+
     def test_legiscan_refusal(self):
         with self.assertRaises(sources.SourceError):
             sources.parse_legiscan({"status": "ERROR"}, DAY)
