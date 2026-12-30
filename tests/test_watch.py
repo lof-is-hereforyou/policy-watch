@@ -158,6 +158,11 @@ class Run(unittest.TestCase):
         self.assertIsNone(saved["data/state.json"]["congress"]["ok"])
         self.assertFalse(saved["data/state.json"]["admh"]["ok"])
 
+    def test_health_and_family_systems(self):
+        self.assertEqual(words.systems("Mental health care in rural hospitals"), ["physical-health-care"])
+        self.assertEqual(words.systems("Support for family caregivers"), ["family-friends-and-community"])
+        self.assertEqual(words.systems("Licensing of marriage and family therapists"), [])
+
     def test_rss_is_valid_and_escaped(self):
         f = {"title": "t", "about": "a", "checked_at": "2027-02-10T10:00:00+00:00", "domains": [{"id": "workforce", "label": "Workforce"}],
              "items": [{"id": "x", "title": "A <b> & c", "source": "s", "source_url": "https://x/", "date": "2027-02-01", "status": None, "first_seen": "2027-02-01", "domain_ids": ["workforce"]}]}

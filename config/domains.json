@@ -32,9 +32,9 @@
   },
   {
    "id": "access-and-service-delivery",
-   "label": "Access and service delivery",
+   "label": "Treatment services",
    "group": "care",
-   "description": "Outpatient care, telehealth, wait times and getting to care"
+   "description": "Outpatient, telehealth and residential treatment for mental health and substance use"
   },
   {
    "id": "crisis-and-acute-care",
@@ -52,7 +52,7 @@
  "connected_systems": [
   {
    "id": "children-and-schools",
-   "label": "Children and schools",
+   "label": "Schools and child welfare",
    "description": "Schools, child welfare and early childhood programs"
   },
   {
@@ -64,6 +64,16 @@
    "id": "housing-and-social-conditions",
    "label": "Housing, transportation and basic needs",
    "description": "Housing, public transit, food, employment, income and broadband"
+  },
+  {
+   "id": "physical-health-care",
+   "label": "Physical health care",
+   "description": "Primary care, hospitals and other medical care"
+  },
+  {
+   "id": "family-friends-and-community",
+   "label": "Family, friends and community",
+   "description": "Families, caregivers, friends, faith groups and community organizations"
   }
  ],
  "groups": [
@@ -80,7 +90,7 @@
   {
    "id": "intersecting",
    "label": "Intersecting systems",
-   "description": "Schools, courts, housing and transportation, which affect mental health care and are affected by it."
+   "description": "Schools, courts, housing, physical health care and family, which affect mental health care and are affected by it."
   }
  ]
 }

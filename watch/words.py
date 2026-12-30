@@ -29,6 +29,8 @@ SYSTEMS = {
     "children-and-schools": r"\b(?:child(?:ren)?|youth|minors?|juvenile|school|student|foster|child welfare|adolescent|pediatric|education|head start|parent(?:al|s)?)\b",
     "courts-police-and-jails": r"\b(?:courts?|jails?|prisons?|sheriff|police|law enforcement|probate|inmates?|corrections?|criminal|justice|incarcerat\w*|parole|probation|reentry)\b",
     "housing-and-social-conditions": r"\b(?:housing|homeless\w*|evict\w*|transportation|public transit|food (?:assistance|stamps|insecurity)|nutrition assistance|unemploy\w*|broadband|boarding homes?)\b",
+    "physical-health-care": r"\b(?:primary care|physical health|hospitals?|rural health|health centers?|emergency departments?|integrated care|collaborative care|maternal|chronic (?:disease|pain|condition)s?)\b",
+    "family-friends-and-community": r"(?<!marriage and )\b(?:famil(?:y|ies)|caregivers?|kinship|faith[ -]based|church(?:es)?|community organizations?)\b",
 }
 SYSTEMS = {k: re.compile(v, re.I) for k, v in SYSTEMS.items()}
 
