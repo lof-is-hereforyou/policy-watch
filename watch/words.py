@@ -26,9 +26,9 @@ HARM = re.compile(r"suicide[sd]?\b(?!.{0,30}(?:prevent|hotline|lifeline|crisis l
                   r"\b(?:dies?|died|dead|deaths?|killed|killing|murder\w*|shoot\w*|shot|stabb\w*|rape\w*|assault\w*|execution|executed)\b", re.I)
 
 SYSTEMS = {
-    "children-and-schools": r"\b(?:child(?:ren)?|youth|minors?|juvenile|school|student|foster|adolescent|pediatric|education|head start|parent(?:al|s)?)\b",
-    "courts-police-and-jails": r"\b(?:courts?|jails?|prisons?|sheriff|police|law enforcement|probate|inmates?|corrections?|criminal|justice|incarcerat\w*|parole|probation)\b",
-    "housing-and-social-conditions": r"\b(?:housing|homeless\w*|evict\w*|transportation|food assistance|unemploy\w*|boarding homes?)\b",
+    "children-and-schools": r"\b(?:child(?:ren)?|youth|minors?|juvenile|school|student|foster|child welfare|adolescent|pediatric|education|head start|parent(?:al|s)?)\b",
+    "courts-police-and-jails": r"\b(?:courts?|jails?|prisons?|sheriff|police|law enforcement|probate|inmates?|corrections?|criminal|justice|incarcerat\w*|parole|probation|reentry)\b",
+    "housing-and-social-conditions": r"\b(?:housing|homeless\w*|evict\w*|transportation|public transit|food (?:assistance|stamps|insecurity)|nutrition assistance|unemploy\w*|broadband|boarding homes?)\b",
 }
 SYSTEMS = {k: re.compile(v, re.I) for k, v in SYSTEMS.items()}
 

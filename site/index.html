@@ -23,11 +23,11 @@ const el=(t,x,p)=>{const e=document.createElement(t);if(x)e.textContent=x;if(p)p
 const day=s=>new Date(s.length>10?s:s+'T12:00:00').toLocaleDateString('en-US',{month:'long',day:'numeric',year:'numeric'});
 const safe=u=>/^https:\/\//.test(u)?u:'#';
 fetch('policy-feed.json').then(r=>{if(!r.ok)throw 0;return r.json()}).then(f=>{
-  const names=Object.fromEntries(f.domains.map(d=>[d.id,d.label]));
+  const names=Object.fromEntries([...f.domains,...f.connected_systems].map(d=>[d.id,d.label]));
   document.getElementById('checked').textContent=(f.checked_at?'Last checked '+day(f.checked_at)+'. ':'Not checked yet. ')+f.items.length+' items.';
   for(const i of f.items){const li=el('li','',document.getElementById('list')),a=el('a',i.title,li);a.href=safe(i.source_url);
     el('small',[i.source,i.status,day(i.date)].filter(Boolean).join(' · '),li);
-    el('small',i.domain_ids.map(d=>names[d]).join(', ')||'Not sorted yet',li)}
+    el('small',[...i.domain_ids,...i.system_ids].map(d=>names[d]).join(', ')||'Not sorted yet',li)}
   for(const s of f.sources){const li=el('li','',document.getElementById('sources')),a=el('a',s.name,li);a.href=safe(s.home);
     el('small',s.note||(s.last_checked?'Last checked '+day(s.last_checked)+'.':'Not checked yet.'),li);if(s.credit)el('small',s.credit,li)}
 }).catch(()=>{document.getElementById('checked').textContent='The list could not be loaded. Please try again later.'});

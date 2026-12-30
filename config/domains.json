@@ -4,63 +4,83 @@
    "id": "policy-and-governance",
    "label": "Policy and governance",
    "group": "foundation",
-   "question": "Who sets the rules, and who is accountable?"
+   "description": "State and federal law, regulation, boards and oversight"
   },
   {
    "id": "financing-and-coverage",
    "label": "Financing and coverage",
    "group": "foundation",
-   "question": "Who pays for care, and what is covered?"
+   "description": "Medicaid, private insurance, state and local budgets, and grants"
   },
   {
    "id": "workforce",
    "label": "Workforce",
    "group": "foundation",
-   "question": "Are there enough trained people to provide care?"
+   "description": "Recruitment, licensing, training and retention"
   },
   {
    "id": "data-evaluation-and-quality",
    "label": "Data, evaluation and quality",
    "group": "foundation",
-   "question": "How do we know whether care is working?"
+   "description": "Data collection, outcome measurement and quality standards"
   },
   {
    "id": "prevention-and-early-intervention",
    "label": "Prevention and early intervention",
    "group": "care",
-   "question": "Can problems be caught before they become emergencies?"
+   "description": "School programs, screening, suicide prevention and early treatment"
   },
   {
    "id": "access-and-service-delivery",
    "label": "Access and service delivery",
    "group": "care",
-   "question": "Can people get the care they need, when and where they need it?"
+   "description": "Outpatient care, telehealth, wait times and getting to care"
   },
   {
    "id": "crisis-and-acute-care",
    "label": "Crisis and acute care",
    "group": "care",
-   "question": "What happens in an emergency?"
+   "description": "988, mobile crisis teams, crisis centers and inpatient care"
   },
   {
    "id": "community-supports-and-recovery",
    "label": "Community supports and recovery",
    "group": "care",
-   "question": "What helps people stay well and take part in their community?"
+   "description": "Peer support, supportive housing, employment and rehabilitation"
   }
  ],
  "connected_systems": [
   {
    "id": "children-and-schools",
-   "label": "Children and schools"
+   "label": "Children and schools",
+   "description": "Schools, child welfare and early childhood programs"
   },
   {
    "id": "courts-police-and-jails",
-   "label": "Courts, police and jails"
+   "label": "Courts, police and jails",
+   "description": "Law enforcement, courts, jails, prisons and reentry"
   },
   {
    "id": "housing-and-social-conditions",
-   "label": "Housing and social conditions"
+   "label": "Housing, transportation and basic needs",
+   "description": "Housing, public transit, food, employment, income and broadband"
+  }
+ ],
+ "groups": [
+  {
+   "id": "foundation",
+   "label": "Foundational systems",
+   "description": "Policy, funding, staffing and data that all services depend on."
+  },
+  {
+   "id": "care",
+   "label": "Continuum of mental health care",
+   "description": "Services and support for people and families, from prevention through recovery."
+  },
+  {
+   "id": "intersecting",
+   "label": "Intersecting systems",
+   "description": "Schools, courts, housing and transportation, which affect mental health care and are affected by it."
   }
  ]
 }
