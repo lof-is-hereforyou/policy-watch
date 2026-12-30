@@ -24,10 +24,12 @@ RULES = {
 RULES = {k: re.compile(v, re.I) for k, v in RULES.items()}
 # Phrases that settle the question by themselves.
 STRONG = {
+    "data-evaluation-and-quality": r"data collection",
+    "prevention-and-early-intervention": r"\bprevent(?:ion|ing)\b|stigma|early psychosis",
     "financing-and-coverage": r"block grant|appropriations? (?:for|from|bill)|state directed payment|essential health benefit",
-    "workforce": r"counseling compact|loan repayment|workforce",
+    "workforce": r"counseling compact|loan repayment|workforce|officer wellness",
     "access-and-service-delivery": r"telehealth|telemedicine",
-    "crisis-and-acute-care": r"\b988\b|crisis (?:center|care|system|line)",
+    "crisis-and-acute-care": r"\b988\b|crisis (?:center|care|system|line)|overdose|suicide",
 }
 STRONG = {k: re.compile(v, re.I) for k, v in STRONG.items()}
 STOP = set("the and for with that from this are was were has have its not but their which who into under other than such any all may shall"

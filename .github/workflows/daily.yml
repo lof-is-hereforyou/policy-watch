@@ -26,9 +26,11 @@ jobs:
     timeout-minutes: 20
     environment:
       name: github-pages
-      url: ${{ steps.deploy.outputs.page_url }}
+      url: ${{ steps.deploy.outputs.page_url || steps.again.outputs.page_url }}
     steps:
       - uses: actions/checkout@v7
+        with:
+          ref: main # the newest list, even if another run saved one while this run waited
       - uses: actions/setup-python@v7
         with:
           python-version: "3.13"
@@ -48,7 +50,7 @@ jobs:
           git add data/items.json data/state.json
           git diff --cached --quiet && exit 0
           git commit -m "Daily check $(date -u +%F)"
-          git pull --rebase origin main
+          git pull --rebase -X theirs origin main
           git push origin HEAD:main
       - name: Open issues for passages to recheck
         env:
@@ -59,4 +61,11 @@ jobs:
           path: public
           include-hidden-files: true
       - id: deploy
+        uses: actions/deploy-pages@v5
+        continue-on-error: true
+      - name: Wait before trying once more
+        if: steps.deploy.outcome == 'failure'
+        run: sleep 45
+      - id: again
+        if: steps.deploy.outcome == 'failure'
         uses: actions/deploy-pages@v5

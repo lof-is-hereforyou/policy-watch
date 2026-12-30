@@ -27,7 +27,7 @@ HARM = re.compile(r"suicide[sd]?\b(?!.{0,30}(?:prevent|hotline|lifeline|crisis l
 
 SYSTEMS = {
     "children-and-schools": r"\b(?:child(?:ren)?|youth|minors?|juvenile|school|student|foster|adolescent|pediatric|education|head start|parent(?:al|s)?)\b",
-    "courts-police-and-jails": r"\b(?:courts?|jails?|prisons?|sheriff|police|law enforcement|probate|inmates?|corrections?|criminal|incarcerat\w*|parole|probation)\b",
+    "courts-police-and-jails": r"\b(?:courts?|jails?|prisons?|sheriff|police|law enforcement|probate|inmates?|corrections?|criminal|justice|incarcerat\w*|parole|probation)\b",
     "housing-and-social-conditions": r"\b(?:housing|homeless\w*|evict\w*|transportation|food assistance|unemploy\w*|boarding homes?)\b",
 }
 SYSTEMS = {k: re.compile(v, re.I) for k, v in SYSTEMS.items()}
