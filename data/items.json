@@ -13,6 +13,24 @@
   "first_seen": "2026-12-30"
  },
  {
+  "id": "us-bill-119-hr11615",
+  "title": "H.R. 11615: To support the behavioral needs of students and youth, invest in the school-based behavioral health workforce, and ensure access to mental health and substance use disorder benefits.",
+  "source": "Congress.gov",
+  "source_url": "https://www.congress.gov/bill/119th-congress/house-bill/11615",
+  "date": "2026-12-24",
+  "type": "bill",
+  "jurisdiction": "Federal",
+  "status": "In committee",
+  "last_action": "Referred to the House Committee on Education and Workforce.",
+  "domain_ids": [
+   "workforce"
+  ],
+  "system_ids": [
+   "children-and-schools"
+  ],
+  "first_seen": "2026-12-30"
+ },
+ {
   "id": "news-2026-12-23-repub-trump-admin-appeals-ruling-that-nixed-work-requirements-for-medically-frail-medicai",
   "title": "Trump admin appeals ruling that nixed work requirements for ‘medically frail’ Medicaid patients",
   "source": "Alabama Reflector",
@@ -40,6 +58,146 @@
    "access-and-service-delivery"
   ],
   "system_ids": [],
+  "first_seen": "2026-12-30"
+ },
+ {
+  "id": "us-bill-119-s1924",
+  "title": "S. 1924: Improving Mental Health Access for Students Act",
+  "source": "Congress.gov",
+  "source_url": "https://www.congress.gov/bill/119th-congress/senate-bill/1924",
+  "date": "2026-12-21",
+  "type": "bill",
+  "jurisdiction": "Federal",
+  "status": "Active",
+  "last_action": "Held at the desk.",
+  "domain_ids": [
+   "access-and-service-delivery",
+   "prevention-and-early-intervention"
+  ],
+  "system_ids": [],
+  "first_seen": "2026-12-30"
+ },
+ {
+  "id": "us-bill-119-s3257",
+  "title": "S. 3257: John A. Hauser Mental Health in Aviation Act",
+  "source": "Congress.gov",
+  "source_url": "https://www.congress.gov/bill/119th-congress/senate-bill/3257",
+  "date": "2026-12-18",
+  "type": "bill",
+  "jurisdiction": "Federal",
+  "status": "Sent to the President",
+  "last_action": "Presented to President.",
+  "domain_ids": [],
+  "system_ids": [],
+  "first_seen": "2026-12-30"
+ },
+ {
+  "id": "us-bill-119-s6053",
+  "title": "S. 6053: A bill to require the Comptroller General of the United States to conduct a study on deaths in substance use disorder treatment facilities and sober living homes.",
+  "source": "Congress.gov",
+  "source_url": "https://www.congress.gov/bill/119th-congress/senate-bill/6053",
+  "date": "2026-12-17",
+  "type": "bill",
+  "jurisdiction": "Federal",
+  "status": "In committee",
+  "last_action": "Read twice and referred to the Committee on Health, Education, Labor, and Pensions.",
+  "domain_ids": [
+   "access-and-service-delivery"
+  ],
+  "system_ids": [],
+  "first_seen": "2026-12-30"
+ },
+ {
+  "id": "us-bill-119-s6028",
+  "title": "S. 6028: A bill to provide emergency assistance to States, territories, Tribal nations, and local areas affected by substance use disorder, including the use of opioids and stimulants, and to make financial assistance available to States, territories, Tribal nations, local areas, public or private nonprofit entities, and certain health providers, to provide for the development, organization, coordination,…",
+  "source": "Congress.gov",
+  "source_url": "https://www.congress.gov/bill/119th-congress/senate-bill/6028",
+  "date": "2026-12-17",
+  "type": "bill",
+  "jurisdiction": "Federal",
+  "status": "In committee",
+  "last_action": "Read twice and referred to the Committee on Health, Education, Labor, and Pensions.",
+  "domain_ids": [
+   "crisis-and-acute-care",
+   "access-and-service-delivery"
+  ],
+  "system_ids": [],
+  "first_seen": "2026-12-30"
+ },
+ {
+  "id": "us-bill-119-hr11546",
+  "title": "H.R. 11546: Comprehensive Addiction Resources Emergency Act of 2026",
+  "source": "Congress.gov",
+  "source_url": "https://www.congress.gov/bill/119th-congress/house-bill/11546",
+  "date": "2026-12-17",
+  "type": "bill",
+  "jurisdiction": "Federal",
+  "status": "In committee",
+  "last_action": "Referred to the Committee on Energy and Commerce, and in addition to the Committees on Natural Resources, the Judiciary, and Oversight and Government Reform, for a period to be subsequently…",
+  "domain_ids": [
+   "crisis-and-acute-care"
+  ],
+  "system_ids": [],
+  "first_seen": "2026-12-30"
+ },
+ {
+  "id": "us-bill-119-s5993",
+  "title": "S. 5993: Veterans Mental Health Continuity Act",
+  "source": "Congress.gov",
+  "source_url": "https://www.congress.gov/bill/119th-congress/senate-bill/5993",
+  "date": "2026-12-16",
+  "type": "bill",
+  "jurisdiction": "Federal",
+  "status": "In committee",
+  "last_action": "Read twice and referred to the Committee on Veterans' Affairs.",
+  "domain_ids": [],
+  "system_ids": [],
+  "first_seen": "2026-12-30"
+ },
+ {
+  "id": "us-bill-119-s5991",
+  "title": "S. 5991: Better Mental Health Care for Americans Act",
+  "source": "Congress.gov",
+  "source_url": "https://www.congress.gov/bill/119th-congress/senate-bill/5991",
+  "date": "2026-12-16",
+  "type": "bill",
+  "jurisdiction": "Federal",
+  "status": "In committee",
+  "last_action": "Read twice and referred to the Committee on Finance.",
+  "domain_ids": [],
+  "system_ids": [],
+  "first_seen": "2026-12-30"
+ },
+ {
+  "id": "us-bill-119-s5988",
+  "title": "S. 5988: Connecting Community Behavioral Health Act",
+  "source": "Congress.gov",
+  "source_url": "https://www.congress.gov/bill/119th-congress/senate-bill/5988",
+  "date": "2026-12-16",
+  "type": "bill",
+  "jurisdiction": "Federal",
+  "status": "In committee",
+  "last_action": "Read twice and referred to the Committee on Finance.",
+  "domain_ids": [],
+  "system_ids": [],
+  "first_seen": "2026-12-30"
+ },
+ {
+  "id": "us-bill-119-hr11475",
+  "title": "H.R. 11475: Cady Housh and Gemesha Thomas Student Suicide Prevention Act of 2026",
+  "source": "Congress.gov",
+  "source_url": "https://www.congress.gov/bill/119th-congress/house-bill/11475",
+  "date": "2026-12-16",
+  "type": "bill",
+  "jurisdiction": "Federal",
+  "status": "In committee",
+  "last_action": "Referred to the Committee on Energy and Commerce, and in addition to the Committee on Education and Workforce, for a period to be subsequently determined by the Speaker, in each case for…",
+  "domain_ids": [
+   "prevention-and-early-intervention"
+  ],
+  "system_ids": [
+   "children-and-schools"
+  ],
   "first_seen": "2026-12-30"
  },
  {
@@ -73,6 +231,22 @@
   "first_seen": "2026-12-30"
  },
  {
+  "id": "us-bill-119-hr11252",
+  "title": "H.R. 11252: Mental Health Support for Foster Youth Act",
+  "source": "Congress.gov",
+  "source_url": "https://www.congress.gov/bill/119th-congress/house-bill/11252",
+  "date": "2026-12-08",
+  "type": "bill",
+  "jurisdiction": "Federal",
+  "status": "In committee",
+  "last_action": "Referred to the House Committee on Energy and Commerce.",
+  "domain_ids": [],
+  "system_ids": [
+   "children-and-schools"
+  ],
+  "first_seen": "2026-12-30"
+ },
+ {
   "id": "fr-2026-24578",
   "title": "Agency Information Collection Activities: Revision Proposed Collection: Revision to the Community Mental Health Services Block Grant and Substance Use Prevention, Treatment, and Recovery Services Block Grant FY 2028-2029 Plan and Report Guide",
   "source": "Federal Register",
@@ -89,6 +263,50 @@
   "first_seen": "2026-12-30"
  },
  {
+  "id": "us-bill-119-s5844",
+  "title": "S. 5844: Justice and Mental Health Collaboration Reauthorization Act of 2026",
+  "source": "Congress.gov",
+  "source_url": "https://www.congress.gov/bill/119th-congress/senate-bill/5844",
+  "date": "2026-12-02",
+  "type": "bill",
+  "jurisdiction": "Federal",
+  "status": "In committee",
+  "last_action": "Read twice and referred to the Committee on the Judiciary.",
+  "domain_ids": [],
+  "system_ids": [],
+  "first_seen": "2026-12-30"
+ },
+ {
+  "id": "us-bill-119-hr11191",
+  "title": "H.R. 11191: Justice and Mental Health Collaboration Program Reauthorization Act of 2026.",
+  "source": "Congress.gov",
+  "source_url": "https://www.congress.gov/bill/119th-congress/house-bill/11191",
+  "date": "2026-12-02",
+  "type": "bill",
+  "jurisdiction": "Federal",
+  "status": "In committee",
+  "last_action": "Referred to the House Committee on the Judiciary.",
+  "domain_ids": [],
+  "system_ids": [],
+  "first_seen": "2026-12-30"
+ },
+ {
+  "id": "us-bill-119-hr11184",
+  "title": "H.R. 11184: No Red Tape For Addiction Treatment Act",
+  "source": "Congress.gov",
+  "source_url": "https://www.congress.gov/bill/119th-congress/house-bill/11184",
+  "date": "2026-12-02",
+  "type": "bill",
+  "jurisdiction": "Federal",
+  "status": "In committee",
+  "last_action": "Referred to the House Committee on Energy and Commerce.",
+  "domain_ids": [
+   "access-and-service-delivery"
+  ],
+  "system_ids": [],
+  "first_seen": "2026-12-30"
+ },
+ {
   "id": "fr-2026-24421",
   "title": "Special Registrations for Telemedicine and Limited State Telemedicine Registrations",
   "source": "Federal Register",
@@ -99,6 +317,38 @@
   "status": "Final rule",
   "domain_ids": [
    "access-and-service-delivery"
+  ],
+  "system_ids": [],
+  "first_seen": "2026-12-30"
+ },
+ {
+  "id": "us-bill-119-s5831",
+  "title": "S. 5831: Mental Health Workforce and Language Access Act of 2026",
+  "source": "Congress.gov",
+  "source_url": "https://www.congress.gov/bill/119th-congress/senate-bill/5831",
+  "date": "2026-12-01",
+  "type": "bill",
+  "jurisdiction": "Federal",
+  "status": "In committee",
+  "last_action": "Read twice and referred to the Committee on Health, Education, Labor, and Pensions.",
+  "domain_ids": [
+   "workforce"
+  ],
+  "system_ids": [],
+  "first_seen": "2026-12-30"
+ },
+ {
+  "id": "us-bill-119-hr11181",
+  "title": "H.R. 11181: Mental Health Workforce and Language Access Act of 2026",
+  "source": "Congress.gov",
+  "source_url": "https://www.congress.gov/bill/119th-congress/house-bill/11181",
+  "date": "2026-12-01",
+  "type": "bill",
+  "jurisdiction": "Federal",
+  "status": "In committee",
+  "last_action": "Referred to the House Committee on Energy and Commerce.",
+  "domain_ids": [
+   "workforce"
   ],
   "system_ids": [],
   "first_seen": "2026-12-30"
@@ -120,6 +370,81 @@
   "first_seen": "2026-12-30"
  },
  {
+  "id": "us-bill-119-hr7030",
+  "title": "H.R. 7030: Securing Facilities for Mental Health Services Act",
+  "source": "Congress.gov",
+  "source_url": "https://www.congress.gov/bill/119th-congress/house-bill/7030",
+  "date": "2026-11-24",
+  "type": "bill",
+  "jurisdiction": "Federal",
+  "status": "Active",
+  "last_action": "Placed on the Union Calendar, Calendar No. 787.",
+  "domain_ids": [],
+  "system_ids": [],
+  "first_seen": "2026-12-30"
+ },
+ {
+  "id": "us-bill-119-s5795",
+  "title": "S. 5795: Mental Health Justice Act of 2026",
+  "source": "Congress.gov",
+  "source_url": "https://www.congress.gov/bill/119th-congress/senate-bill/5795",
+  "date": "2026-11-19",
+  "type": "bill",
+  "jurisdiction": "Federal",
+  "status": "In committee",
+  "last_action": "Read twice and referred to the Committee on Health, Education, Labor, and Pensions.",
+  "domain_ids": [],
+  "system_ids": [],
+  "first_seen": "2026-12-30"
+ },
+ {
+  "id": "us-bill-119-s5788",
+  "title": "S. 5788: Native Behavioral Health Access Improvement Act of 2026",
+  "source": "Congress.gov",
+  "source_url": "https://www.congress.gov/bill/119th-congress/senate-bill/5788",
+  "date": "2026-11-19",
+  "type": "bill",
+  "jurisdiction": "Federal",
+  "status": "In committee",
+  "last_action": "Read twice and referred to the Committee on Indian Affairs.",
+  "domain_ids": [
+   "access-and-service-delivery"
+  ],
+  "system_ids": [],
+  "first_seen": "2026-12-30"
+ },
+ {
+  "id": "us-bill-119-hr11117",
+  "title": "H.R. 11117: Mental Health Justice Act of 2026",
+  "source": "Congress.gov",
+  "source_url": "https://www.congress.gov/bill/119th-congress/house-bill/11117",
+  "date": "2026-11-19",
+  "type": "bill",
+  "jurisdiction": "Federal",
+  "status": "In committee",
+  "last_action": "Referred to the Committee on Energy and Commerce, and in addition to the Committee on the Judiciary, for a period to be subsequently determined by the Speaker, in each case for consideration of such…",
+  "domain_ids": [],
+  "system_ids": [],
+  "first_seen": "2026-12-30"
+ },
+ {
+  "id": "us-bill-119-hr11116",
+  "title": "H.R. 11116: Improving Mental Health Access from the Emergency Department Act of 2026",
+  "source": "Congress.gov",
+  "source_url": "https://www.congress.gov/bill/119th-congress/house-bill/11116",
+  "date": "2026-11-19",
+  "type": "bill",
+  "jurisdiction": "Federal",
+  "status": "In committee",
+  "last_action": "Referred to the House Committee on Energy and Commerce.",
+  "domain_ids": [
+   "access-and-service-delivery",
+   "crisis-and-acute-care"
+  ],
+  "system_ids": [],
+  "first_seen": "2026-12-30"
+ },
+ {
   "id": "fr-2026-23461",
   "title": "Medicare, Medicaid, and Marketplace Programs; Comprehensive Regulations To Uncover Suspicious Healthcare (CRUSH)",
   "source": "Federal Register",
@@ -133,6 +458,89 @@
    "financing-and-coverage"
   ],
   "system_ids": [],
+  "first_seen": "2026-12-30"
+ },
+ {
+  "id": "us-bill-119-s5743",
+  "title": "S. 5743: Veterans Crisis Line Improvement Act of 2026",
+  "source": "Congress.gov",
+  "source_url": "https://www.congress.gov/bill/119th-congress/senate-bill/5743",
+  "date": "2026-11-18",
+  "type": "bill",
+  "jurisdiction": "Federal",
+  "status": "In committee",
+  "last_action": "Read twice and referred to the Committee on Veterans' Affairs.",
+  "domain_ids": [
+   "crisis-and-acute-care"
+  ],
+  "system_ids": [],
+  "first_seen": "2026-12-30"
+ },
+ {
+  "id": "us-bill-119-s5732",
+  "title": "S. 5732: Preventing Overdoses with Test Strips Act",
+  "source": "Congress.gov",
+  "source_url": "https://www.congress.gov/bill/119th-congress/senate-bill/5732",
+  "date": "2026-11-17",
+  "type": "bill",
+  "jurisdiction": "Federal",
+  "status": "In committee",
+  "last_action": "Read twice and referred to the Committee on Health, Education, Labor, and Pensions.",
+  "domain_ids": [
+   "data-evaluation-and-quality"
+  ],
+  "system_ids": [],
+  "first_seen": "2026-12-30"
+ },
+ {
+  "id": "us-bill-119-hr11045",
+  "title": "H.R. 11045: Preventing Overdoses with Test Strips Act",
+  "source": "Congress.gov",
+  "source_url": "https://www.congress.gov/bill/119th-congress/house-bill/11045",
+  "date": "2026-11-17",
+  "type": "bill",
+  "jurisdiction": "Federal",
+  "status": "In committee",
+  "last_action": "Referred to the House Committee on Energy and Commerce.",
+  "domain_ids": [
+   "data-evaluation-and-quality"
+  ],
+  "system_ids": [],
+  "first_seen": "2026-12-30"
+ },
+ {
+  "id": "us-bill-119-hr11035",
+  "title": "H.R. 11035: Closing the Substance Use Care Gap Act of 2026",
+  "source": "Congress.gov",
+  "source_url": "https://www.congress.gov/bill/119th-congress/house-bill/11035",
+  "date": "2026-11-13",
+  "type": "bill",
+  "jurisdiction": "Federal",
+  "status": "In committee",
+  "last_action": "Referred to the House Committee on Energy and Commerce.",
+  "domain_ids": [
+   "financing-and-coverage",
+   "access-and-service-delivery"
+  ],
+  "system_ids": [],
+  "first_seen": "2026-12-30"
+ },
+ {
+  "id": "us-bill-119-s5710",
+  "title": "S. 5710: CARE for Student Mental Health Act",
+  "source": "Congress.gov",
+  "source_url": "https://www.congress.gov/bill/119th-congress/senate-bill/5710",
+  "date": "2026-11-10",
+  "type": "bill",
+  "jurisdiction": "Federal",
+  "status": "In committee",
+  "last_action": "Read twice and referred to the Committee on Health, Education, Labor, and Pensions.",
+  "domain_ids": [
+   "prevention-and-early-intervention"
+  ],
+  "system_ids": [
+   "children-and-schools"
+  ],
   "first_seen": "2026-12-30"
  },
  {
@@ -183,6 +591,22 @@
   "first_seen": "2026-12-30"
  },
  {
+  "id": "us-bill-119-hr10876",
+  "title": "H.R. 10876: Behavioral Healthcare Deregulation Act",
+  "source": "Congress.gov",
+  "source_url": "https://www.congress.gov/bill/119th-congress/house-bill/10876",
+  "date": "2026-10-22",
+  "type": "bill",
+  "jurisdiction": "Federal",
+  "status": "In committee",
+  "last_action": "Referred to the Committee on Ways and Means, and in addition to the Committee on Energy and Commerce, for a period to be subsequently determined by the Speaker, in each case for consideration of such…",
+  "domain_ids": [
+   "policy-and-governance"
+  ],
+  "system_ids": [],
+  "first_seen": "2026-12-30"
+ },
+ {
   "id": "fr-2026-20427",
   "title": "Design and Safety Considerations for Clinical Trials Involving Ibogaine Drug Products; Request for Information",
   "source": "Federal Register",
@@ -210,6 +634,22 @@
   "domain_ids": [
    "financing-and-coverage",
    "workforce"
+  ],
+  "system_ids": [],
+  "first_seen": "2026-12-30"
+ },
+ {
+  "id": "us-bill-119-hr10240",
+  "title": "H.R. 10240: Behavioral Health Crisis Services Expansion Act of 2026",
+  "source": "Congress.gov",
+  "source_url": "https://www.congress.gov/bill/119th-congress/house-bill/10240",
+  "date": "2026-09-10",
+  "type": "bill",
+  "jurisdiction": "Federal",
+  "status": "In committee",
+  "last_action": "Referred to the Subcommittee on Health.",
+  "domain_ids": [
+   "crisis-and-acute-care"
   ],
   "system_ids": [],
   "first_seen": "2026-12-30"
@@ -323,6 +763,313 @@
   "comments_close": "2026-08-13",
   "domain_ids": [
    "access-and-service-delivery"
+  ],
+  "system_ids": [],
+  "first_seen": "2026-12-30"
+ },
+ {
+  "id": "us-bill-119-hr8776",
+  "title": "H.R. 8776: Officer Wellness and Peer Support Act of 2026",
+  "source": "Congress.gov",
+  "source_url": "https://www.congress.gov/bill/119th-congress/house-bill/8776",
+  "date": "2026-05-13",
+  "type": "bill",
+  "jurisdiction": "Federal",
+  "status": "In committee",
+  "last_action": "Referred to the House Committee on the Judiciary.",
+  "domain_ids": [
+   "workforce"
+  ],
+  "system_ids": [],
+  "first_seen": "2026-12-30"
+ },
+ {
+  "id": "us-bill-119-hr8487",
+  "title": "H.R. 8487: Ensuring Excellence in Mental Health Act",
+  "source": "Congress.gov",
+  "source_url": "https://www.congress.gov/bill/119th-congress/house-bill/8487",
+  "date": "2026-04-23",
+  "type": "bill",
+  "jurisdiction": "Federal",
+  "status": "In committee",
+  "last_action": "Referred to the Committee on Energy and Commerce, and in addition to the Committee on Ways and Means, for a period to be subsequently determined by the Speaker, in each case for consideration of such…",
+  "domain_ids": [],
+  "system_ids": [],
+  "first_seen": "2026-12-30"
+ },
+ {
+  "id": "us-bill-119-hres1103",
+  "title": "H.Res. 1103: Expressing support for the designation of the week beginning March 2, 2026, as \"School Social Work Week\".",
+  "source": "Congress.gov",
+  "source_url": "https://www.congress.gov/bill/119th-congress/house-resolution/1103",
+  "date": "2026-03-04",
+  "type": "bill",
+  "jurisdiction": "Federal",
+  "status": "In committee",
+  "last_action": "Referred to the House Committee on Education and Workforce.",
+  "domain_ids": [
+   "workforce"
+  ],
+  "system_ids": [
+   "children-and-schools"
+  ],
+  "first_seen": "2026-12-30"
+ },
+ {
+  "id": "us-bill-119-hr7049",
+  "title": "H.R. 7049: Improving Mental Health Care and Coordination for Homeless Veterans Act",
+  "source": "Congress.gov",
+  "source_url": "https://www.congress.gov/bill/119th-congress/house-bill/7049",
+  "date": "2026-02-24",
+  "type": "bill",
+  "jurisdiction": "Federal",
+  "status": "In committee",
+  "last_action": "Forwarded by Subcommittee to Full Committee by Voice Vote.",
+  "domain_ids": [
+   "community-supports-and-recovery"
+  ],
+  "system_ids": [
+   "housing-and-social-conditions"
+  ],
+  "first_seen": "2026-12-30"
+ },
+ {
+  "id": "us-bill-119-hr2878",
+  "title": "H.R. 2878: Daniel J. Harvey, Jr. and Adam Lambert Improving Servicemember Transition to Reduce Veteran Suicide Act",
+  "source": "Congress.gov",
+  "source_url": "https://www.congress.gov/bill/119th-congress/house-bill/2878",
+  "date": "2026-01-21",
+  "type": "bill",
+  "jurisdiction": "Federal",
+  "status": "In committee",
+  "last_action": "Subcommittee Hearings Held",
+  "domain_ids": [
+   "crisis-and-acute-care"
+  ],
+  "system_ids": [],
+  "first_seen": "2026-12-30"
+ },
+ {
+  "id": "us-bill-119-s414",
+  "title": "S. 414: ADS for Mental Health Services Act",
+  "source": "Congress.gov",
+  "source_url": "https://www.congress.gov/bill/119th-congress/senate-bill/414",
+  "date": "2025-12-10",
+  "type": "bill",
+  "jurisdiction": "Federal",
+  "status": "Active",
+  "last_action": "Held at the desk.",
+  "domain_ids": [
+   "access-and-service-delivery",
+   "prevention-and-early-intervention"
+  ],
+  "system_ids": [],
+  "first_seen": "2026-12-30"
+ },
+ {
+  "id": "us-bill-119-hr6226",
+  "title": "H.R. 6226: Latino Youth Mental Health Empowerment Act",
+  "source": "Congress.gov",
+  "source_url": "https://www.congress.gov/bill/119th-congress/house-bill/6226",
+  "date": "2025-11-20",
+  "type": "bill",
+  "jurisdiction": "Federal",
+  "status": "In committee",
+  "last_action": "Referred to the House Committee on Energy and Commerce.",
+  "domain_ids": [],
+  "system_ids": [
+   "children-and-schools"
+  ],
+  "first_seen": "2026-12-30"
+ },
+ {
+  "id": "us-bill-119-hr6131",
+  "title": "H.R. 6131: Increasing Access to Mental Health in Schools Act",
+  "source": "Congress.gov",
+  "source_url": "https://www.congress.gov/bill/119th-congress/house-bill/6131",
+  "date": "2025-11-19",
+  "type": "bill",
+  "jurisdiction": "Federal",
+  "status": "In committee",
+  "last_action": "Referred to the House Committee on Education and Workforce.",
+  "domain_ids": [
+   "prevention-and-early-intervention"
+  ],
+  "system_ids": [],
+  "first_seen": "2026-12-30"
+ },
+ {
+  "id": "us-bill-119-hr5557",
+  "title": "H.R. 5557: Mental Health Services for Students Act of 2025",
+  "source": "Congress.gov",
+  "source_url": "https://www.congress.gov/bill/119th-congress/house-bill/5557",
+  "date": "2025-09-23",
+  "type": "bill",
+  "jurisdiction": "Federal",
+  "status": "In committee",
+  "last_action": "Referred to the House Committee on Energy and Commerce.",
+  "domain_ids": [
+   "prevention-and-early-intervention"
+  ],
+  "system_ids": [],
+  "first_seen": "2026-12-30"
+ },
+ {
+  "id": "us-bill-119-hr5434",
+  "title": "H.R. 5434: 988 LGBTQ+ Youth Access Act of 2025",
+  "source": "Congress.gov",
+  "source_url": "https://www.congress.gov/bill/119th-congress/house-bill/5434",
+  "date": "2025-09-17",
+  "type": "bill",
+  "jurisdiction": "Federal",
+  "status": "In committee",
+  "last_action": "Referred to the House Committee on Energy and Commerce.",
+  "domain_ids": [
+   "crisis-and-acute-care"
+  ],
+  "system_ids": [
+   "children-and-schools"
+  ],
+  "first_seen": "2026-12-30"
+ },
+ {
+  "id": "us-bill-119-hr5306",
+  "title": "H.R. 5306: Gun Suicide Prevention Act of 2025",
+  "source": "Congress.gov",
+  "source_url": "https://www.congress.gov/bill/119th-congress/house-bill/5306",
+  "date": "2025-09-11",
+  "type": "bill",
+  "jurisdiction": "Federal",
+  "status": "In committee",
+  "last_action": "Referred to the House Committee on Energy and Commerce.",
+  "domain_ids": [
+   "prevention-and-early-intervention"
+  ],
+  "system_ids": [],
+  "first_seen": "2026-12-30"
+ },
+ {
+  "id": "us-bill-119-hr5217",
+  "title": "H.R. 5217: Rural Behavioral Health Improvement Act of 2025",
+  "source": "Congress.gov",
+  "source_url": "https://www.congress.gov/bill/119th-congress/house-bill/5217",
+  "date": "2025-09-08",
+  "type": "bill",
+  "jurisdiction": "Federal",
+  "status": "In committee",
+  "last_action": "Referred to the Committee on Energy and Commerce, and in addition to the Committee on Ways and Means, for a period to be subsequently determined by the Speaker, in each case for consideration of such…",
+  "domain_ids": [
+   "access-and-service-delivery"
+  ],
+  "system_ids": [],
+  "first_seen": "2026-12-30"
+ },
+ {
+  "id": "us-bill-119-s1098",
+  "title": "S. 1098: Opioid Overdose Data Collection Enhancement Act",
+  "source": "Congress.gov",
+  "source_url": "https://www.congress.gov/bill/119th-congress/senate-bill/1098",
+  "date": "2025-07-28",
+  "type": "bill",
+  "jurisdiction": "Federal",
+  "status": "Active",
+  "last_action": "Placed on Senate Legislative Calendar under General Orders. Calendar No. 127.",
+  "domain_ids": [
+   "data-evaluation-and-quality"
+  ],
+  "system_ids": [],
+  "first_seen": "2026-12-30"
+ },
+ {
+  "id": "us-bill-119-hr4186",
+  "title": "H.R. 4186: Connecting Students with Mental Health Services Act",
+  "source": "Congress.gov",
+  "source_url": "https://www.congress.gov/bill/119th-congress/house-bill/4186",
+  "date": "2025-06-26",
+  "type": "bill",
+  "jurisdiction": "Federal",
+  "status": "In committee",
+  "last_action": "Referred to the Committee on Education and Workforce, and in addition to the Committee on Energy and Commerce, for a period to be subsequently determined by the Speaker, in each case for…",
+  "domain_ids": [
+   "prevention-and-early-intervention"
+  ],
+  "system_ids": [],
+  "first_seen": "2026-12-30"
+ },
+ {
+  "id": "us-bill-119-hr3757",
+  "title": "H.R. 3757: Pride In Mental Health Act of 2025",
+  "source": "Congress.gov",
+  "source_url": "https://www.congress.gov/bill/119th-congress/house-bill/3757",
+  "date": "2025-06-05",
+  "type": "bill",
+  "jurisdiction": "Federal",
+  "status": "In committee",
+  "last_action": "Referred to the House Committee on Energy and Commerce.",
+  "domain_ids": [],
+  "system_ids": [],
+  "first_seen": "2026-12-30"
+ },
+ {
+  "id": "us-bill-119-hr3567",
+  "title": "H.R. 3567: Put School Counselors Where They’re Needed Act",
+  "source": "Congress.gov",
+  "source_url": "https://www.congress.gov/bill/119th-congress/house-bill/3567",
+  "date": "2025-05-21",
+  "type": "bill",
+  "jurisdiction": "Federal",
+  "status": "In committee",
+  "last_action": "Referred to the House Committee on Education and Workforce.",
+  "domain_ids": [
+   "prevention-and-early-intervention"
+  ],
+  "system_ids": [
+   "children-and-schools"
+  ],
+  "first_seen": "2026-12-30"
+ },
+ {
+  "id": "us-bill-119-hr3534",
+  "title": "H.R. 3534: Mental Health in Schools Excellence Program Act of 2025",
+  "source": "Congress.gov",
+  "source_url": "https://www.congress.gov/bill/119th-congress/house-bill/3534",
+  "date": "2025-05-21",
+  "type": "bill",
+  "jurisdiction": "Federal",
+  "status": "In committee",
+  "last_action": "Referred to the House Committee on Education and Workforce.",
+  "domain_ids": [
+   "prevention-and-early-intervention"
+  ],
+  "system_ids": [],
+  "first_seen": "2026-12-30"
+ },
+ {
+  "id": "us-bill-119-hr3316",
+  "title": "H.R. 3316: Stop Mental Health Stigma in Our Communities Act of 2025",
+  "source": "Congress.gov",
+  "source_url": "https://www.congress.gov/bill/119th-congress/house-bill/3316",
+  "date": "2025-05-09",
+  "type": "bill",
+  "jurisdiction": "Federal",
+  "status": "In committee",
+  "last_action": "Referred to the House Committee on Energy and Commerce.",
+  "domain_ids": [],
+  "system_ids": [],
+  "first_seen": "2026-12-30"
+ },
+ {
+  "id": "us-bill-119-hres275",
+  "title": "H.Res. 275: Supporting the goals and ideals of Social Work Month and World Social Work Day on March 18, 2025.",
+  "source": "Congress.gov",
+  "source_url": "https://www.congress.gov/bill/119th-congress/house-resolution/275",
+  "date": "2025-03-31",
+  "type": "bill",
+  "jurisdiction": "Federal",
+  "status": "In committee",
+  "last_action": "Referred to the House Committee on Education and Workforce.",
+  "domain_ids": [
+   "workforce"
   ],
   "system_ids": [],
   "first_seen": "2026-12-30"
