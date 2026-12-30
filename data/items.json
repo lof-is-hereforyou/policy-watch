@@ -1,1 +1,505 @@
-[]
+[
+ {
+  "id": "admh-27-mhsu-02",
+  "title": "Memo 27-MHSU-02: Serving Individuals without a Social Security Number (SSN)",
+  "source": "Alabama Department of Mental Health",
+  "source_url": "https://mh.alabama.gov/27-mhsu-02/",
+  "date": "2026-12-28",
+  "type": "notice",
+  "jurisdiction": "Alabama",
+  "status": "Provider memo",
+  "domain_ids": [],
+  "system_ids": [],
+  "first_seen": "2026-12-30"
+ },
+ {
+  "id": "news-mp-admin-appeals-ruling-that-nixed-work-requirements-for-medically-frail-medicaid-patients",
+  "title": "Trump admin appeals ruling that nixed work requirements for ‘medically frail’ Medicaid patients",
+  "source": "Alabama Reflector",
+  "source_url": "https://alabamareflector.com/2026/12/23/repub/trump-admin-appeals-ruling-that-nixed-work-requirements-for-medically-frail-medicaid-patients/",
+  "date": "2026-12-23",
+  "type": "news",
+  "jurisdiction": "Alabama",
+  "status": "News report",
+  "domain_ids": [
+   "financing-and-coverage"
+  ],
+  "system_ids": [],
+  "first_seen": "2026-12-30"
+ },
+ {
+  "id": "fr-2026-26196",
+  "title": "Reducing Bureaucracy and Burden for the Repatriation of Mentally Ill Nationals",
+  "source": "Federal Register",
+  "source_url": "https://www.federalregister.gov/documents/2026/12/23/2026-26196/reducing-bureaucracy-and-burden-for-the-repatriation-of-mentally-ill-nationals",
+  "date": "2026-12-23",
+  "type": "rule",
+  "jurisdiction": "Federal",
+  "status": "Final rule",
+  "domain_ids": [
+   "access-and-service-delivery"
+  ],
+  "system_ids": [],
+  "first_seen": "2026-12-30"
+ },
+ {
+  "id": "fr-2026-26124",
+  "title": "Joint Brain, Behavioral, and Mental Health and Medical Health (BBMH/MED) Scientific Merit Review Board, Federal Register Notice of Meeting",
+  "source": "Federal Register",
+  "source_url": "https://www.federalregister.gov/documents/2026/12/23/2026-26124/joint-brain-behavioral-and-mental-health-and-medical-health-bbmhmed-scientific-merit-review-board",
+  "date": "2026-12-23",
+  "type": "notice",
+  "jurisdiction": "Federal",
+  "status": "Notice",
+  "domain_ids": [
+   "policy-and-governance"
+  ],
+  "system_ids": [],
+  "first_seen": "2026-12-30"
+ },
+ {
+  "id": "news-repub-national-healthcare-spending-in-2025-outpaced-economy-for-third-year-researchers-say",
+  "title": "National healthcare spending in 2025 outpaced economy for third year, researchers say",
+  "source": "Alabama Reflector",
+  "source_url": "https://alabamareflector.com/2026/12/17/repub/national-healthcare-spending-in-2025-outpaced-economy-for-third-year-researchers-say/",
+  "date": "2026-12-17",
+  "type": "news",
+  "jurisdiction": "Alabama",
+  "status": "News report",
+  "domain_ids": [
+   "financing-and-coverage"
+  ],
+  "system_ids": [],
+  "first_seen": "2026-12-30"
+ },
+ {
+  "id": "news-ub-trump-pushes-states-to-adopt-tougher-criminal-penalties-prosecute-more-minors-as-adults",
+  "title": "Trump pushes states to adopt tougher criminal penalties, prosecute more minors as adults",
+  "source": "Alabama Reflector",
+  "source_url": "https://alabamareflector.com/2026/12/14/repub/trump-pushes-states-to-adopt-tougher-criminal-penalties-prosecute-more-minors-as-adults/",
+  "date": "2026-12-15",
+  "type": "news",
+  "jurisdiction": "Alabama",
+  "status": "News report",
+  "domain_ids": [],
+  "system_ids": [
+   "children-and-schools",
+   "courts-police-and-jails"
+  ],
+  "first_seen": "2026-12-30"
+ },
+ {
+  "id": "fr-2026-25389",
+  "title": "Proposed Data Collection Submitted for Public Comment and Recommendations",
+  "source": "Federal Register",
+  "source_url": "https://www.federalregister.gov/documents/2026/12/14/2026-25389/proposed-data-collection-submitted-for-public-comment-and-recommendations",
+  "date": "2026-12-14",
+  "type": "notice",
+  "jurisdiction": "Federal",
+  "status": "Notice",
+  "comments_close": "2027-02-12",
+  "domain_ids": [
+   "data-evaluation-and-quality"
+  ],
+  "system_ids": [],
+  "first_seen": "2026-12-30"
+ },
+ {
+  "id": "news-repub-majority-of-states-need-to-delay-enforcing-work-requirements-on-medicaid-populations",
+  "title": "Majority of states need to delay enforcing work requirements on Medicaid populations",
+  "source": "Alabama Reflector",
+  "source_url": "https://alabamareflector.com/2026/12/11/repub/majority-of-states-need-to-delay-enforcing-work-requirements-on-medicaid-populations/",
+  "date": "2026-12-11",
+  "type": "news",
+  "jurisdiction": "Alabama",
+  "status": "News report",
+  "domain_ids": [
+   "financing-and-coverage"
+  ],
+  "system_ids": [],
+  "first_seen": "2026-12-30"
+ },
+ {
+  "id": "news-11-repub-state-medicaid-spending-expected-to-grow-even-as-enrollment-declines-survey-finds",
+  "title": "State Medicaid spending expected to grow even as enrollment declines, survey finds",
+  "source": "Alabama Reflector",
+  "source_url": "https://alabamareflector.com/2026/12/11/repub/state-medicaid-spending-expected-to-grow-even-as-enrollment-declines-survey-finds/",
+  "date": "2026-12-11",
+  "type": "news",
+  "jurisdiction": "Alabama",
+  "status": "News report",
+  "domain_ids": [
+   "financing-and-coverage"
+  ],
+  "system_ids": [],
+  "first_seen": "2026-12-30"
+ },
+ {
+  "id": "news-2026-12-07-repub-some-communities-try-adding-telehealth-to-residents-water-bills",
+  "title": "Some communities try adding telehealth to residents' water bills",
+  "source": "Alabama Reflector",
+  "source_url": "https://alabamareflector.com/2026/12/07/repub/some-communities-try-adding-telehealth-to-residents-water-bills/",
+  "date": "2026-12-07",
+  "type": "news",
+  "jurisdiction": "Alabama",
+  "status": "News report",
+  "domain_ids": [
+   "access-and-service-delivery"
+  ],
+  "system_ids": [
+   "children-and-schools"
+  ],
+  "first_seen": "2026-12-30"
+ },
+ {
+  "id": "fr-2026-24578",
+  "title": "Agency Information Collection Activities: Revision Proposed Collection: Revision to the Community Mental Health Services Block Grant and Substance Use Prevention, Treatment, and Recovery Services Block Grant FY 2028-2029 Plan and Report Guide",
+  "source": "Federal Register",
+  "source_url": "https://www.federalregister.gov/documents/2026/12/04/2026-24578/agency-information-collection-activities-revision-proposed-collection-revision-to-the-community",
+  "date": "2026-12-04",
+  "type": "notice",
+  "jurisdiction": "Federal",
+  "status": "Notice",
+  "comments_close": "2027-02-02",
+  "domain_ids": [
+   "financing-and-coverage"
+  ],
+  "system_ids": [],
+  "first_seen": "2026-12-30"
+ },
+ {
+  "id": "fr-2026-24421",
+  "title": "Special Registrations for Telemedicine and Limited State Telemedicine Registrations",
+  "source": "Federal Register",
+  "source_url": "https://www.federalregister.gov/documents/2026/12/02/2026-24421/special-registrations-for-telemedicine-and-limited-state-telemedicine-registrations",
+  "date": "2026-12-02",
+  "type": "rule",
+  "jurisdiction": "Federal",
+  "status": "Final rule",
+  "domain_ids": [
+   "data-evaluation-and-quality"
+  ],
+  "system_ids": [],
+  "first_seen": "2026-12-30"
+ },
+ {
+  "id": "fr-2026-24131",
+  "title": "National Institute of Mental Health; Notice of Meeting",
+  "source": "Federal Register",
+  "source_url": "https://www.federalregister.gov/documents/2026/11/27/2026-24131/national-institute-of-mental-health-notice-of-meeting",
+  "date": "2026-11-27",
+  "type": "notice",
+  "jurisdiction": "Federal",
+  "status": "Notice",
+  "domain_ids": [],
+  "system_ids": [],
+  "first_seen": "2026-12-30"
+ },
+ {
+  "id": "fr-2026-23962",
+  "title": "Renaming Narcotic Treatment Program (NTP) to Opioid Treatment Program (OTP) in DEA Regulations",
+  "source": "Federal Register",
+  "source_url": "https://www.federalregister.gov/documents/2026/11/25/2026-23962/renaming-narcotic-treatment-program-ntp-to-opioid-treatment-program-otp-in-dea-regulations",
+  "date": "2026-11-25",
+  "type": "rule",
+  "jurisdiction": "Federal",
+  "status": "Final rule",
+  "domain_ids": [
+   "access-and-service-delivery",
+   "policy-and-governance"
+  ],
+  "system_ids": [],
+  "first_seen": "2026-12-30"
+ },
+ {
+  "id": "fr-2026-23461",
+  "title": "Medicare, Medicaid, and Marketplace Programs; Comprehensive Regulations To Uncover Suspicious Healthcare (CRUSH)",
+  "source": "Federal Register",
+  "source_url": "https://www.federalregister.gov/documents/2026/11/19/2026-23461/medicare-medicaid-and-marketplace-programs-comprehensive-regulations-to-uncover-suspicious",
+  "date": "2026-11-19",
+  "type": "rule",
+  "jurisdiction": "Federal",
+  "status": "Proposed rule",
+  "comments_close": "2027-01-19",
+  "domain_ids": [
+   "financing-and-coverage"
+  ],
+  "system_ids": [
+   "children-and-schools"
+  ],
+  "first_seen": "2026-12-30"
+ },
+ {
+  "id": "fr-2026-22743",
+  "title": "Medicare and Medicaid Programs; CY 2027 Payment Policies Under the Physician Fee Schedule and Other Changes to Part B Payment and Coverage Policies; Medicare Shared Savings Program Requirements; and Medicare Prescription Drug Inflation Rebate Program",
+  "source": "Federal Register",
+  "source_url": "https://www.federalregister.gov/documents/2026/11/09/2026-22743/medicare-and-medicaid-programs-cy-2027-payment-policies-under-the-physician-fee-schedule-and-other",
+  "date": "2026-11-09",
+  "type": "rule",
+  "jurisdiction": "Federal",
+  "status": "Final rule",
+  "domain_ids": [
+   "financing-and-coverage",
+   "access-and-service-delivery"
+  ],
+  "system_ids": [],
+  "first_seen": "2026-12-30"
+ },
+ {
+  "id": "fr-2026-22123",
+  "title": "Reducing Bureaucracy and Burden for Block Grants",
+  "source": "Federal Register",
+  "source_url": "https://www.federalregister.gov/documents/2026/10/29/2026-22123/reducing-bureaucracy-and-burden-for-block-grants",
+  "date": "2026-10-29",
+  "type": "rule",
+  "jurisdiction": "Federal",
+  "status": "Proposed rule",
+  "comments_close": "2026-11-30",
+  "domain_ids": [
+   "financing-and-coverage"
+  ],
+  "system_ids": [],
+  "first_seen": "2026-12-30"
+ },
+ {
+  "id": "admh-national-red-ribbon-week-make-a-difference-be-a-hero-stay-drug-free",
+  "title": "National Red Ribbon Week – Make a Difference. Be a Hero. Stay Drug Free",
+  "source": "Alabama Department of Mental Health",
+  "source_url": "https://mh.alabama.gov/national-red-ribbon-week-make-a-difference-be-a-hero-stay-drug-free/",
+  "date": "2026-10-23",
+  "type": "notice",
+  "jurisdiction": "Alabama",
+  "status": "Press release",
+  "domain_ids": [
+   "prevention-and-early-intervention"
+  ],
+  "system_ids": [],
+  "first_seen": "2026-12-30"
+ },
+ {
+  "id": "fr-2026-20825",
+  "title": "2025-2026 IACC Summary of Advances",
+  "source": "Federal Register",
+  "source_url": "https://www.federalregister.gov/documents/2026/10/13/2026-20825/2025-2026-iacc-summary-of-advances",
+  "date": "2026-10-13",
+  "type": "notice",
+  "jurisdiction": "Federal",
+  "status": "Notice",
+  "comments_close": "2026-10-23",
+  "domain_ids": [
+   "policy-and-governance"
+  ],
+  "system_ids": [],
+  "first_seen": "2026-12-30"
+ },
+ {
+  "id": "fr-2026-20427",
+  "title": "Design and Safety Considerations for Clinical Trials Involving Ibogaine Drug Products; Request for Information",
+  "source": "Federal Register",
+  "source_url": "https://www.federalregister.gov/documents/2026/10/06/2026-20427/design-and-safety-considerations-for-clinical-trials-involving-ibogaine-drug-products-request-for",
+  "date": "2026-10-06",
+  "type": "notice",
+  "jurisdiction": "Federal",
+  "status": "Notice",
+  "comments_close": "2026-11-20",
+  "domain_ids": [
+   "data-evaluation-and-quality"
+  ],
+  "system_ids": [],
+  "first_seen": "2026-12-30"
+ },
+ {
+  "id": "fr-2026-20314",
+  "title": "Submission for Office of Management and Budget Review; Mental Health Assessment Form and Onsite Health Intervention Form",
+  "source": "Federal Register",
+  "source_url": "https://www.federalregister.gov/documents/2026/10/05/2026-20314/submission-for-office-of-management-and-budget-review-mental-health-assessment-form-and-onsite",
+  "date": "2026-10-05",
+  "type": "notice",
+  "jurisdiction": "Federal",
+  "status": "Notice",
+  "comments_close": "2026-11-04",
+  "domain_ids": [
+   "data-evaluation-and-quality"
+  ],
+  "system_ids": [
+   "children-and-schools"
+  ],
+  "first_seen": "2026-12-30"
+ },
+ {
+  "id": "fr-2026-18729",
+  "title": "Announcing the Intent To Award a Single-Source Supplement for Expanding Outreach and Professional Training To Engage Older Adults With Behavioral Health Conditions in Evidence-Based Health Promotion Programs",
+  "source": "Federal Register",
+  "source_url": "https://www.federalregister.gov/documents/2026/09/14/2026-18729/announcing-the-intent-to-award-a-single-source-supplement-for-expanding-outreach-and-professional",
+  "date": "2026-09-14",
+  "type": "notice",
+  "jurisdiction": "Federal",
+  "status": "Notice",
+  "domain_ids": [
+   "financing-and-coverage",
+   "workforce"
+  ],
+  "system_ids": [],
+  "first_seen": "2026-12-30"
+ },
+ {
+  "id": "fr-2026-18167",
+  "title": "Reducing Bureaucracy and Burden for the Repatriation of Mentally Ill Nationals",
+  "source": "Federal Register",
+  "source_url": "https://www.federalregister.gov/documents/2026/09/04/2026-18167/reducing-bureaucracy-and-burden-for-the-repatriation-of-mentally-ill-nationals",
+  "date": "2026-09-04",
+  "type": "rule",
+  "jurisdiction": "Federal",
+  "status": "Proposed rule",
+  "comments_close": "2026-10-05",
+  "domain_ids": [
+   "policy-and-governance",
+   "access-and-service-delivery"
+  ],
+  "system_ids": [
+   "children-and-schools"
+  ],
+  "first_seen": "2026-12-30"
+ },
+ {
+  "id": "fr-2026-17989",
+  "title": "National Institute of Mental Health; Notice of Meeting",
+  "source": "Federal Register",
+  "source_url": "https://www.federalregister.gov/documents/2026/09/03/2026-17989/national-institute-of-mental-health-notice-of-meeting",
+  "date": "2026-09-03",
+  "type": "notice",
+  "jurisdiction": "Federal",
+  "status": "Notice",
+  "domain_ids": [],
+  "system_ids": [],
+  "first_seen": "2026-12-30"
+ },
+ {
+  "id": "fr-2026-16852",
+  "title": "Solicitation of Nominations for Appointment to the World Trade Center Health Program Scientific/Technical Advisory Committee",
+  "source": "Federal Register",
+  "source_url": "https://www.federalregister.gov/documents/2026/08/19/2026-16852/solicitation-of-nominations-for-appointment-to-the-world-trade-center-health-program",
+  "date": "2026-08-19",
+  "type": "notice",
+  "jurisdiction": "Federal",
+  "status": "Notice",
+  "domain_ids": [
+   "policy-and-governance"
+  ],
+  "system_ids": [],
+  "first_seen": "2026-12-30"
+ },
+ {
+  "id": "fr-2026-16508",
+  "title": "Medicaid Program; Prohibition on Federal Medicaid and Children's Health Insurance Program Funding for Sex-Rejecting Procedures Furnished to Children",
+  "source": "Federal Register",
+  "source_url": "https://www.federalregister.gov/documents/2026/08/13/2026-16508/medicaid-program-prohibition-on-federal-medicaid-and-childrens-health-insurance-program-funding-for",
+  "date": "2026-08-13",
+  "type": "rule",
+  "jurisdiction": "Federal",
+  "status": "Final rule",
+  "domain_ids": [
+   "financing-and-coverage"
+  ],
+  "system_ids": [
+   "children-and-schools"
+  ],
+  "first_seen": "2026-12-30"
+ },
+ {
+  "id": "fr-2026-15588",
+  "title": "Medicare Program; FY 2027 Inpatient Psychiatric Facilities Prospective Payment System-Rate Update",
+  "source": "Federal Register",
+  "source_url": "https://www.federalregister.gov/documents/2026/07/31/2026-15588/medicare-program-fy-2027-inpatient-psychiatric-facilities-prospective-payment-system-rate-update",
+  "date": "2026-07-31",
+  "type": "rule",
+  "jurisdiction": "Federal",
+  "status": "Final rule",
+  "domain_ids": [
+   "crisis-and-acute-care",
+   "financing-and-coverage"
+  ],
+  "system_ids": [],
+  "first_seen": "2026-12-30"
+ },
+ {
+  "id": "fr-2026-15413",
+  "title": "Announcement of the Intent To Award Single-Source Grants (Multiple Recipients) for Necessary Expenses Directly Related to the Consequences of Hurricanes Fiona and Ian",
+  "source": "Federal Register",
+  "source_url": "https://www.federalregister.gov/documents/2026/07/30/2026-15413/announcement-of-the-intent-to-award-single-source-grants-multiple-recipients-for-necessary-expenses",
+  "date": "2026-07-30",
+  "type": "notice",
+  "jurisdiction": "Federal",
+  "status": "Notice",
+  "domain_ids": [
+   "financing-and-coverage"
+  ],
+  "system_ids": [
+   "children-and-schools"
+  ],
+  "first_seen": "2026-12-30"
+ },
+ {
+  "id": "fr-2026-14327",
+  "title": "Medicare and Medicaid Programs; CY 2027 Payment Policies Under the Physician Fee Schedule and Other Changes to Part B Payment and Coverage Policies; Medicare Shared Savings Program Requirements; and Medicare Prescription Drug Inflation Rebate Program",
+  "source": "Federal Register",
+  "source_url": "https://www.federalregister.gov/documents/2026/07/16/2026-14327/medicare-and-medicaid-programs-cy-2027-payment-policies-under-the-physician-fee-schedule-and-other",
+  "date": "2026-07-16",
+  "type": "rule",
+  "jurisdiction": "Federal",
+  "status": "Proposed rule",
+  "comments_close": "2026-09-14",
+  "domain_ids": [
+   "financing-and-coverage",
+   "access-and-service-delivery"
+  ],
+  "system_ids": [],
+  "first_seen": "2026-12-30"
+ },
+ {
+  "id": "fr-2026-14158",
+  "title": "Psychedelic Drugs: Considerations for Clinical Investigations; Guidance for Industry; Availability",
+  "source": "Federal Register",
+  "source_url": "https://www.federalregister.gov/documents/2026/07/14/2026-14158/psychedelic-drugs-considerations-for-clinical-investigations-guidance-for-industry-availability",
+  "date": "2026-07-14",
+  "type": "notice",
+  "jurisdiction": "Federal",
+  "status": "Notice",
+  "domain_ids": [
+   "access-and-service-delivery"
+  ],
+  "system_ids": [],
+  "first_seen": "2026-12-30"
+ },
+ {
+  "id": "fr-2026-14146",
+  "title": "Request for Information, Training and Care Delivery Models for Safe Administration of Potential FDA-Approved Psychedelic Therapies in Ambulatory Clinical Settings",
+  "source": "Federal Register",
+  "source_url": "https://www.federalregister.gov/documents/2026/07/14/2026-14146/request-for-information-training-and-care-delivery-models-for-safe-administration-of-potential",
+  "date": "2026-07-14",
+  "type": "notice",
+  "jurisdiction": "Federal",
+  "status": "Notice",
+  "comments_close": "2026-08-13",
+  "domain_ids": [
+   "access-and-service-delivery"
+  ],
+  "system_ids": [],
+  "first_seen": "2026-12-30"
+ },
+ {
+  "id": "fr-2026-13833",
+  "title": "Joint Brain, Behavioral, and Mental Health and Medical Health (BBMH/MED) Scientific Merit Review Board, Notice of Meeting",
+  "source": "Federal Register",
+  "source_url": "https://www.federalregister.gov/documents/2026/07/09/2026-13833/joint-brain-behavioral-and-mental-health-and-medical-health-bbmhmed-scientific-merit-review-board",
+  "date": "2026-07-09",
+  "type": "notice",
+  "jurisdiction": "Federal",
+  "status": "Notice",
+  "domain_ids": [
+   "policy-and-governance"
+  ],
+  "system_ids": [],
+  "first_seen": "2026-12-30"
+ }
+]
