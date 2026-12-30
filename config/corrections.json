@@ -1,0 +1,3 @@
+{
+ "_how": "Fix an item by its id. Example: \"fr-2026-12345\": {\"domain_ids\": [\"workforce\"]} moves it; {\"hide\": true} removes it. Ids are in policy-feed.json."
+}

@@ -1,0 +1,62 @@
+# Checks the sources once a day, saves what changed, and publishes the feed to GitHub Pages.
+# Settings -> Pages -> Source must be "GitHub Actions".
+name: Daily policy check
+
+on:
+  schedule:
+    - cron: "17 10 * * *" # 4:17 AM Central in winter, 5:17 AM in summer
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths-ignore: ["data/**", "**.md"]
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+  issues: write
+
+concurrency:
+  group: daily
+  cancel-in-progress: false
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.13"
+      - name: Test
+        run: python3 -m unittest discover -s tests
+      - name: Ask the sources and build the feed
+        id: run
+        env:
+          LEGISCAN_KEY: ${{ secrets.LEGISCAN_KEY }}
+          CONGRESS_KEY: ${{ secrets.CONGRESS_KEY }}
+        run: python3 -m watch.run
+      - name: Save what changed
+        if: always() && steps.run.outcome != 'skipped'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/items.json data/state.json
+          git diff --cached --quiet && exit 0
+          git commit -m "Daily check $(date -u +%F)"
+          git pull --rebase origin main
+          git push origin HEAD:main
+      - name: Open issues for passages to recheck
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python3 watch/open_issues.py
+      - uses: actions/upload-pages-artifact@v5
+        with:
+          path: public
+          include-hidden-files: true
+      - id: deploy
+        uses: actions/deploy-pages@v5

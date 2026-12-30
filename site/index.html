@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mental health policy watch</title>
+<link rel="alternate" type="application/rss+xml" title="Mental health policy watch" href="feed.xml">
+<style>
+body{margin:0 auto;max-width:44rem;padding:1.5rem 1.25rem 4rem;font:1rem/1.55 system-ui,sans-serif;color:#2B2F36;background:#fff}
+h1{font-size:1.7rem;line-height:1.2;color:#14171C}a{color:#1D4F91}ul{list-style:none;padding:0}li{padding:.75rem 0;border-top:1px solid #D9DEE5;overflow-wrap:anywhere}small{display:block;color:#5B616B;font-size:.9rem}
+</style>
+</head>
+<body>
+<h1>Mental health policy watch</h1>
+<p>Bills, rules, notices and news about mental health policy in Alabama, checked once a day. Items are chosen and sorted by word rules, without AI. Being listed is not support or opposition.</p>
+<p><a href="feed.xml">RSS feed</a> · <a href="policy-feed.json">Data file (JSON)</a> · <a href="https://github.com/lof-is-hereforyou/policy-watch">How it works, and report a mistake</a></p>
+<p id="checked" role="status">Loading the list…</p>
+<ul id="list"></ul>
+<h2>Sources</h2><ul id="sources"></ul>
+<noscript><p>This list needs JavaScript. The <a href="feed.xml">RSS feed</a> has the same items.</p></noscript>
+<script>
+const el=(t,x,p)=>{const e=document.createElement(t);if(x)e.textContent=x;if(p)p.append(e);return e};
+const day=s=>new Date(s.length>10?s:s+'T12:00:00').toLocaleDateString('en-US',{month:'long',day:'numeric',year:'numeric'});
+const safe=u=>/^https:\/\//.test(u)?u:'#';
+fetch('policy-feed.json').then(r=>{if(!r.ok)throw 0;return r.json()}).then(f=>{
+  const names=Object.fromEntries(f.domains.map(d=>[d.id,d.label]));
+  document.getElementById('checked').textContent=(f.checked_at?'Last checked '+day(f.checked_at)+'. ':'Not checked yet. ')+f.items.length+' items.';
+  for(const i of f.items){const li=el('li','',document.getElementById('list')),a=el('a',i.title,li);a.href=safe(i.source_url);
+    el('small',[i.source,i.status,day(i.date)].filter(Boolean).join(' · '),li);
+    el('small',i.domain_ids.map(d=>names[d]).join(', ')||'Not sorted yet',li)}
+  for(const s of f.sources){const li=el('li','',document.getElementById('sources')),a=el('a',s.name,li);a.href=safe(s.home);
+    el('small',s.note||(s.last_checked?'Last checked '+day(s.last_checked)+'.':'Not checked yet.'),li);if(s.credit)el('small',s.credit,li)}
+}).catch(()=>{document.getElementById('checked').textContent='The list could not be loaded. Please try again later.'});
+</script>
+</body>
+</html>

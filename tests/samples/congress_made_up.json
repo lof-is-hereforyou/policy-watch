@@ -1,0 +1,37 @@
+{
+ "bills": [
+  {
+   "congress": 120,
+   "number": "100",
+   "type": "HR",
+   "title": "Mental Health Sample Act",
+   "latestAction": {
+    "actionDate": "2027-02-01",
+    "text": "Referred to the House Committee on Energy and Commerce."
+   },
+   "url": "https://api.congress.gov/x"
+  },
+  {
+   "congress": 120,
+   "number": "5",
+   "type": "S",
+   "title": "Crisis Care Sample Act",
+   "latestAction": {
+    "actionDate": "2027-02-01",
+    "text": "Became Public Law No: 120-3."
+   },
+   "url": "https://api.congress.gov/x"
+  },
+  {
+   "congress": 120,
+   "number": "6",
+   "type": "HR",
+   "title": "Postal Sample Act",
+   "latestAction": {
+    "actionDate": "2027-02-01",
+    "text": "Referred to committee."
+   },
+   "url": "https://api.congress.gov/x"
+  }
+ ]
+}

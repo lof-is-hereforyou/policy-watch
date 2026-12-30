@@ -1,0 +1,73 @@
+{
+ "status": "OK",
+ "masterlist": {
+  "session": {
+   "session_id": 1,
+   "state_id": 1,
+   "year_start": 2027,
+   "year_end": 2027,
+   "sine_die": 0,
+   "session_name": "2027 Regular Session"
+  },
+  "0": {
+   "bill_id": 1,
+   "number": "HB12",
+   "change_hash": "x",
+   "url": "https://legiscan.com/AL/bill/HB12/2027",
+   "status_date": "2027-02-02",
+   "status": 1,
+   "last_action_date": "2027-02-09",
+   "last_action": "Read for the first time",
+   "title": "Mental health, involuntary commitment",
+   "description": "To amend Sections 22-52-1.2 and 22-52-10.4, Code of Alabama 1975"
+  },
+  "1": {
+   "bill_id": 2,
+   "number": "SB9",
+   "change_hash": "x",
+   "url": "https://legiscan.com/AL/bill/SB9/2027",
+   "status_date": "2027-02-02",
+   "status": 4,
+   "last_action_date": "2027-02-09",
+   "last_action": "Enacted",
+   "title": "Mental health, involuntary commitment",
+   "description": "To amend Section 22-52-10.4, Code of Alabama 1975"
+  },
+  "2": {
+   "bill_id": 3,
+   "number": "HB40",
+   "change_hash": "x",
+   "url": "https://legiscan.com/AL/bill/HB40/2027",
+   "status_date": "2027-02-02",
+   "status": 1,
+   "last_action_date": "2027-02-09",
+   "last_action": "Read for the first time",
+   "title": "Motor vehicles, license plates",
+   "description": "Distinctive plates"
+  },
+  "3": {
+   "bill_id": 4,
+   "number": "HJR7",
+   "change_hash": "x",
+   "url": "https://legiscan.com/AL/bill/HJR7/2027",
+   "status_date": "2027-02-02",
+   "status": 4,
+   "last_action_date": "2027-02-09",
+   "last_action": "Read for the first time",
+   "title": "Mental Health Awareness Month",
+   "description": "Recognizing"
+  },
+  "4": {
+   "bill_id": 5,
+   "number": "SB50",
+   "change_hash": "x",
+   "url": "https://legiscan.com/AL/bill/SB50/2027",
+   "status_date": "2027-02-02",
+   "status": 2,
+   "last_action_date": "2027-02-09",
+   "last_action": "Read for the first time",
+   "title": "Education Trust Fund, appropriations for the fiscal year",
+   "description": "Budget"
+  }
+ }
+}

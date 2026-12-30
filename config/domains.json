@@ -1,0 +1,66 @@
+{
+ "domains": [
+  {
+   "id": "policy-and-governance",
+   "label": "Policy and governance",
+   "group": "foundation",
+   "question": "Who sets the rules, and who is accountable?"
+  },
+  {
+   "id": "financing-and-coverage",
+   "label": "Financing and coverage",
+   "group": "foundation",
+   "question": "Who pays for care, and what is covered?"
+  },
+  {
+   "id": "workforce",
+   "label": "Workforce",
+   "group": "foundation",
+   "question": "Are there enough trained people to provide care?"
+  },
+  {
+   "id": "data-evaluation-and-quality",
+   "label": "Data, evaluation and quality",
+   "group": "foundation",
+   "question": "How do we know whether care is working?"
+  },
+  {
+   "id": "prevention-and-early-intervention",
+   "label": "Prevention and early intervention",
+   "group": "care",
+   "question": "Can problems be caught before they become emergencies?"
+  },
+  {
+   "id": "access-and-service-delivery",
+   "label": "Access and service delivery",
+   "group": "care",
+   "question": "Can people get the care they need, when and where they need it?"
+  },
+  {
+   "id": "crisis-and-acute-care",
+   "label": "Crisis and acute care",
+   "group": "care",
+   "question": "What happens in an emergency?"
+  },
+  {
+   "id": "community-supports-and-recovery",
+   "label": "Community supports and recovery",
+   "group": "care",
+   "question": "What helps people stay well and take part in their community?"
+  }
+ ],
+ "connected_systems": [
+  {
+   "id": "children-and-schools",
+   "label": "Children and schools"
+  },
+  {
+   "id": "courts-police-and-jails",
+   "label": "Courts, police and jails"
+  },
+  {
+   "id": "housing-and-social-conditions",
+   "label": "Housing and social conditions"
+  }
+ ]
+}
