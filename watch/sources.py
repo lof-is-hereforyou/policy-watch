@@ -7,7 +7,7 @@ import urllib.error
 import urllib.parse
 import urllib.request
 import xml.etree.ElementTree as ET
-from datetime import date, timedelta
+from datetime import date, datetime, timedelta
 from email.utils import parsedate_to_datetime
 
 from . import words
@@ -271,7 +271,7 @@ def reflector(_ctx):
 
 
 SOURCES = [
-    {"id": "legiscan-al", "name": "Alabama Legislature, via LegiScan", "home": "https://legiscan.com/AL", "run": legiscan, "key": "LEGISCAN_KEY",
+    {"id": "legiscan-al", "name": "Alabama Legislature, via LegiScan", "home": "https://legiscan.com/AL", "run": legiscan, "key": "LEGISCAN_KEY", "every_hours": 20,
      "credit": "Alabama bill data from LegiScan, CC BY 4.0"},
     {"id": "congress", "name": "Congress.gov", "home": "https://www.congress.gov/", "run": congress, "key": "CONGRESS_KEY", "first_days": 30},
     {"id": "federal-register", "name": "Federal Register", "home": "https://www.federalregister.gov/", "run": register, "first_days": 180},
@@ -283,3 +283,13 @@ SOURCES = [
 def since(src, state, today):
     last = state.get(src["id"], {}).get("last_ok")
     return (date.fromisoformat(last[:10]) - timedelta(days=3) if last else today - timedelta(days=src.get("first_days", 30))).isoformat()
+
+
+def too_soon(src, state, now, by_hand=False):
+    """LegiScan allows this list to be fetched once an hour at most. We ask once a day; a run started
+    by hand may ask again after an hour. Failed tries count too."""
+    tried = state.get(src["id"], {}).get("last_try")
+    if not src.get("every_hours") or not tried:
+        return False
+    wait = 1.1 if by_hand else src["every_hours"]
+    return datetime.fromisoformat(now) - datetime.fromisoformat(tried) < timedelta(hours=wait)

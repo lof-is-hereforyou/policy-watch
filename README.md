@@ -21,6 +21,8 @@ and never a summary, an opinion or a position. **Being listed is not support or 
 | [Alabama Department of Mental Health](https://mh.alabama.gov/) | Memos and press releases; developmental disabilities memos are left out | none |
 | [Alabama Reflector](https://alabamareflector.com/) | Headlines about mental health or Medicaid, with a link. No opinion pieces, and no headlines about a death or an act of violence | none |
 
+LegiScan is asked once a day, or at most once an hour when a run is started by hand.
+
 Keys are free. Add them under Settings → Secrets and variables → Actions. A source with no key is skipped and
 the list says so. If a source fails, its older items stay and the page shows when it last answered.
 

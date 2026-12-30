@@ -98,6 +98,11 @@ def collect(today, now, env=os.environ):
             st.update(ok=None, note="Waiting for a free access key.")
             print(f"{s['id']}: no key yet, skipped")
             continue
+        if sources.too_soon(s, state, now, env.get("GITHUB_EVENT_NAME") == "workflow_dispatch"):
+            print(f"{s['id']}: asked recently, skipped")
+            continue
+        if s.get("every_hours"):
+            st["last_try"] = now
         try:
             found = s["run"]({"key": key, "today": today, "since": sources.since(s, state, today)})
         except sources.SourceError as e:

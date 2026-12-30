@@ -119,6 +119,15 @@ class Run(unittest.TestCase):
         for i in items.values():
             self.assertLessEqual(set(i), set(run.ORDER))
 
+    def test_legiscan_is_asked_once_a_day(self):
+        src = next(s for s in sources.SOURCES if s["id"] == "legiscan-al")
+        st = {"legiscan-al": {"last_try": "2027-02-10T10:17:00+00:00"}}
+        self.assertFalse(sources.too_soon(src, {}, "2027-02-10T10:17:00+00:00"))
+        self.assertTrue(sources.too_soon(src, st, "2027-02-10T15:00:00+00:00"))
+        self.assertFalse(sources.too_soon(src, st, "2027-02-11T10:10:00+00:00"))
+        self.assertTrue(sources.too_soon(src, st, "2027-02-10T11:00:00+00:00", by_hand=True))
+        self.assertFalse(sources.too_soon(src, st, "2027-02-10T12:00:00+00:00", by_hand=True))
+
     def test_corrections(self):
         items, fixes = {}, {"al-bill-1": {"hide": True}, "al-bill-2": {"domain_ids": ["workforce"]}}
         run.merge(items, sources.parse_legiscan(js("legiscan_made_up.json"), DAY), self.model, fixes, [], DAY)
