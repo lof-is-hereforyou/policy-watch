@@ -26,6 +26,7 @@ RULES = {k: re.compile(v, re.I) for k, v in RULES.items()}
 STRONG = {
     "financing-and-coverage": r"block grant|appropriations? (?:for|from|bill)|state directed payment|essential health benefit",
     "workforce": r"counseling compact|loan repayment|workforce",
+    "access-and-service-delivery": r"telehealth|telemedicine",
     "crisis-and-acute-care": r"\b988\b|crisis (?:center|care|system|line)",
 }
 STRONG = {k: re.compile(v, re.I) for k, v in STRONG.items()}

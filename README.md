@@ -19,7 +19,7 @@ and never a summary, an opinion or a position. **Being listed is not support or 
 | [Congress.gov](https://api.congress.gov/) | Bills whose title mentions mental health | `CONGRESS_KEY` |
 | [Federal Register](https://www.federalregister.gov/developers) | Rules and notices; routine paperwork notices are left out | none |
 | [Alabama Department of Mental Health](https://mh.alabama.gov/) | Memos and press releases; developmental disabilities memos are left out | none |
-| [Alabama Reflector](https://alabamareflector.com/) | News headlines with a link. No opinion pieces, and no headlines about a death or an act of violence | none |
+| [Alabama Reflector](https://alabamareflector.com/) | Headlines about mental health or Medicaid, with a link. No opinion pieces, and no headlines about a death or an act of violence | none |
 
 Keys are free. Add them under Settings → Secrets and variables → Actions. A source with no key is skipped and
 the list says so. If a source fails, its older items stay and the page shows when it last answered.

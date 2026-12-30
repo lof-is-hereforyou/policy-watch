@@ -16,7 +16,9 @@ COVERAGE = re.compile(r"\bmedicaid\b|essential health benefit|block grants?\b", 
 STATE_BUDGET = re.compile(r"(?:general fund|education trust fund)\b.{0,80}appropriat|appropriat.{0,80}(?:general fund|education trust fund)", re.I)
 
 # Routine federal paperwork.
-ROUTINE = re.compile(r"information collection|notice of closed meeting|sunshine act|privacy act of 1974|agency forms", re.I)
+ROUTINE = re.compile(r"information collection|notice of closed meeting|sunshine act|privacy act of 1974|agency forms|"
+                     r"proposed data collection|office of management and budget|notices? of (?:\w+ )?meetings?\b|scientific merit review|"
+                     r"nominations? for|advisory (?:committee|council|board)|summary of advances", re.I)
 
 # News headlines about a person's death or an act of violence are not policy items, and automatic
 # reposting could do harm. They never enter the feed.

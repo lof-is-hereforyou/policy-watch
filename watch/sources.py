@@ -226,7 +226,7 @@ def rss(body):
 
 
 def slug(url):
-    return re.sub(r"[^a-z0-9]+", "-", urllib.parse.urlsplit(url).path.lower()).strip("-")[-90:]
+    return re.sub(r"[^a-z0-9]+", "-", urllib.parse.urlsplit(url).path.lower()).strip("-")[:100]
 
 
 def parse_admh(body):
@@ -258,7 +258,8 @@ def parse_reflector(body):
         text = " ".join([e["title"], *e["tags"], e["about"]])
         if not url or re.search(r"commentary|opinion|column", " ".join([url, *e["tags"]]), re.I):
             continue
-        if words.HARM.search(e["title"]) or not (words.is_core(text) or words.is_coverage(text)):
+        # The headline itself has to be about mental health or Medicaid; a passing mention is not enough.
+        if words.HARM.search(e["title"]) or not (words.is_core(e["title"]) or words.is_coverage(e["title"])):
             continue
         out.append(item(id=f"news-{slug(url)}", title=e["title"], source="Alabama Reflector", source_url=url, date=e["date"], type="news",
                         jurisdiction="Alabama", status="News report", text=text))

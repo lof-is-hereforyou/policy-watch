@@ -50,6 +50,12 @@ class Sources(unittest.TestCase):
         for inn in ("2026-22123", "2026-10292", "2026-24578", "2026-18167"):
             self.assertIn(inn, got)
 
+    def test_routine_notices(self):
+        for t in ("National Institute of Mental Health; Notice of Meeting", "Behavioral Health; Notice of Closed Meetings",
+                  "Mental Health Scientific Merit Review Board", "Solicitation of Nominations for Appointment"):
+            self.assertTrue(words.ROUTINE.search(t), t)
+        self.assertFalse(words.ROUTINE.search("Availability of Funds for Community Mental Health Centers"))
+
     def test_admh(self):
         got = sources.parse_admh((S / "admh.xml").read_bytes())
         self.assertEqual([i["title"] for i in got], [
@@ -84,6 +90,7 @@ class Sorting(unittest.TestCase):
         for text, want in (("Counseling Compact, licensed professional counselors", "workforce"),
                            ("988 comprehensive behavioral health crisis communication system", "crisis-and-acute-care"),
                            ("Medicaid Managed Care State Directed Payments", "financing-and-coverage"),
+                           ("Special Registrations for Telemedicine", "access-and-service-delivery"),
                            ("Community Mental Health Services Block Grant", "financing-and-coverage"),
                            ("Mental health; involuntary commitment, probate judge", "policy-and-governance")):
             self.assertEqual(sorter.sort_item(text, m)[0], want, text)

@@ -58,7 +58,7 @@ def merge(items, found, model, fixes, cited, today):
         old = items.get(raw["id"])
         new = {k: raw[k] for k in ORDER if raw.get(k) is not None}
         new["domain_ids"] = sorter.sort_item(raw["text"], model)
-        new["system_ids"] = words.systems(raw["text"])
+        new["system_ids"] = words.systems(raw["text"] if raw["type"] == "bill" else raw["title"])
         new["first_seen"] = old["first_seen"] if old else today.isoformat()
         changed = not old or old.get("status") != new.get("status")
         hit = matches(raw, cited) if changed else []
