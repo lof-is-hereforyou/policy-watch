@@ -1,7 +1,10 @@
 {
  "legiscan-al": {
-  "ok": null,
-  "note": "Waiting for a free access key."
+  "ok": true,
+  "note": null,
+  "last_try": "2026-12-30T17:52:44+00:00",
+  "last_ok": "2026-12-30T17:52:44+00:00",
+  "fails": 0
  },
  "congress": {
   "ok": null,
@@ -10,19 +13,19 @@
  "federal-register": {
   "ok": true,
   "note": null,
-  "last_ok": "2026-12-30T17:29:08+00:00",
+  "last_ok": "2026-12-30T17:52:44+00:00",
   "fails": 0
  },
  "admh": {
   "ok": true,
   "note": null,
-  "last_ok": "2026-12-30T17:29:08+00:00",
+  "last_ok": "2026-12-30T17:52:44+00:00",
   "fails": 0
  },
  "alabama-reflector": {
   "ok": true,
   "note": null,
-  "last_ok": "2026-12-30T17:29:08+00:00",
+  "last_ok": "2026-12-30T17:52:44+00:00",
   "fails": 0
  }
 }
