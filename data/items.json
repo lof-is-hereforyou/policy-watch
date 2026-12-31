@@ -1,5 +1,19 @@
 [
  {
+  "id": "us-bill-119-s3257",
+  "title": "S. 3257: John A. Hauser Mental Health in Aviation Act",
+  "source": "Congress.gov",
+  "source_url": "https://www.congress.gov/bill/119th-congress/senate-bill/3257",
+  "date": "2026-12-30",
+  "type": "bill",
+  "jurisdiction": "Federal",
+  "status": "Active",
+  "last_action": "Signed by President.",
+  "domain_ids": [],
+  "system_ids": [],
+  "first_seen": "2026-12-30"
+ },
+ {
   "id": "admh-27-mhsu-02",
   "title": "Memo 27-MHSU-02: Serving Individuals without a Social Security Number (SSN)",
   "source": "Alabama Department of Mental Health",
@@ -74,20 +88,6 @@
    "access-and-service-delivery",
    "prevention-and-early-intervention"
   ],
-  "system_ids": [],
-  "first_seen": "2026-12-30"
- },
- {
-  "id": "us-bill-119-s3257",
-  "title": "S. 3257: John A. Hauser Mental Health in Aviation Act",
-  "source": "Congress.gov",
-  "source_url": "https://www.congress.gov/bill/119th-congress/senate-bill/3257",
-  "date": "2026-12-18",
-  "type": "bill",
-  "jurisdiction": "Federal",
-  "status": "Sent to the President",
-  "last_action": "Presented to President.",
-  "domain_ids": [],
   "system_ids": [],
   "first_seen": "2026-12-30"
  },
@@ -633,6 +633,23 @@
   ],
   "system_ids": [],
   "first_seen": "2026-12-30"
+ },
+ {
+  "id": "us-bill-119-sres946",
+  "title": "S.Res. 946: A resolution designating September 30, 2026, as \"National Veterans Suicide Prevention Day\".",
+  "source": "Congress.gov",
+  "source_url": "https://www.congress.gov/bill/119th-congress/senate-resolution/946",
+  "date": "2026-09-30",
+  "type": "bill",
+  "jurisdiction": "Federal",
+  "status": "Active",
+  "last_action": "Submitted in the Senate, considered, and agreed to without amendment and with a preamble by Unanimous Consent. (consideration: CR S5299; text: CR S5272-5273)",
+  "domain_ids": [
+   "prevention-and-early-intervention",
+   "crisis-and-acute-care"
+  ],
+  "system_ids": [],
+  "first_seen": "2026-12-31"
  },
  {
   "id": "fr-2026-18729",
