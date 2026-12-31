@@ -71,7 +71,10 @@ GitHub turns off scheduled runs after 60 days without activity in a repository; 
 
 ## Data format
 
-`policy-feed.json` has `checked_at`, `domains`, `connected_systems`, `sources` (each with `ok`, `last_checked`, `note`) and `items`:
+`policy-feed.json` has `checked_at`, `domains`, `connected_systems`, `sources` (each with `ok`, `last_checked`, `note`), `items` and `laws`:
 
 `id`, `title`, `source`, `source_url`, `date`, `type` (bill, rule, notice, funding notice, news), `jurisdiction` (Alabama, Federal),
 `domain_ids` (none to two), `system_ids`, `status`, `first_seen`, and sometimes `last_action` and `comments_close`.
+
+`laws` lists every new Alabama law, on any subject, whose title or description names a Code of Alabama section: `id`, `title`,
+`source_url`, `date`, `code`. The coalition website's weekly check compares it with the laws on its Policy in effect list.

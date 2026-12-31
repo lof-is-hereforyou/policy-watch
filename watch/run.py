@@ -20,7 +20,7 @@ ROOT = Path(__file__).resolve().parent.parent
 HOME = "https://lof-is-hereforyou.github.io/policy-watch/"
 KEEP_DAYS = {"news": 180, "notice": 365}
 ORDER = ["id", "title", "source", "source_url", "date", "type", "jurisdiction", "domain_ids", "system_ids", "status", "last_action", "comments_close", "first_seen"]
-CODE = re.compile(r"(?<![\d-])(\d{1,2}[A-Z]?-\d{1,3}[A-Z]?-\d{1,4}(?:\.\d+)?)(?![\d-])")
+CODE = sources.CODE
 
 
 def read(path, default):
@@ -113,6 +113,9 @@ def collect(today, now, env=os.environ):
         else:
             notes += merge(items, found, model, fixes, cited, today)
             st.update(ok=True, note=None, last_ok=now, fails=0)
+            if ctx.get("laws"):
+                laws = {x["id"]: x for x in read("data/laws.json", []) + ctx["laws"] if (x["date"] or "") >= (today - timedelta(days=730)).isoformat()}
+                write("data/laws.json", sorted(laws.values(), key=lambda x: (x["date"], x["id"]), reverse=True))
             if ctx.get("read"):
                 st["read"] = ctx["read"]
                 print(f"{s['id']}: {ctx['read']}")
@@ -136,7 +139,8 @@ def feed(now):
     checked = max((x["last_checked"] for x in srcs if x["last_checked"]), default=None)
     return {"version": 1, "title": "Mental health policy watch", "home": HOME, "checked_at": checked, "built_at": now,
             "about": "Listed automatically by word rules from official sources and one news outlet. Being listed is not support or opposition.",
-            "domains": cfg["domains"], "connected_systems": cfg["connected_systems"], "sources": srcs, "items": read("data/items.json", [])}
+            "domains": cfg["domains"], "connected_systems": cfg["connected_systems"], "sources": srcs, "items": read("data/items.json", []),
+            "laws": read("data/laws.json", [])}
 
 
 def rss(f, limit=60):

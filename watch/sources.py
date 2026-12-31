@@ -99,6 +99,25 @@ def parse_legiscan(doc, today):
     return out
 
 
+CODE = re.compile(r"(?<![\d-])(\d{1,2}[A-Z]?-\d{1,3}[A-Z]?-\d{1,4}(?:\.\d+)?)(?![\d-])")
+
+
+def new_laws(doc):
+    """Every enacted Alabama bill whose title or description names a Code of Alabama section, on any subject.
+    The coalition website compares these with the laws on its own list."""
+    out = []
+    for b in (doc.get("masterlist") or {}).values():
+        num = str(b.get("number") or "")
+        if int(b.get("status") or 0) != 4 or "R" in re.sub(r"\d", "", num)[1:]:
+            continue
+        code = sorted(set(CODE.findall(f"{b.get('title') or ''} {b.get('description') or ''}")))
+        url = official(b.get("url"), "legiscan.com")
+        if code and url:
+            out.append({"id": f"al-bill-{int(b['bill_id'])}", "title": f"{num}: {clean(b.get('title'), 200)}", "source_url": url,
+                        "date": b.get("last_action_date") or b.get("status_date"), "code": code})
+    return out
+
+
 def session_read(doc):
     """Which session LegiScan sent and how many bills, so an empty result can be explained."""
     ml = doc.get("masterlist") or {}
@@ -109,7 +128,7 @@ def session_read(doc):
 def legiscan(ctx):
     doc = get_json("https://api.legiscan.com/", {"key": ctx["key"], "op": "getMasterList", "state": "AL"})
     found = parse_legiscan(doc, ctx["today"])
-    ctx["read"] = session_read(doc)
+    ctx["read"], ctx["laws"] = session_read(doc), new_laws(doc)
     return found
 
 
