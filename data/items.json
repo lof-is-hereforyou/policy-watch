@@ -1,5 +1,23 @@
 [
  {
+  "id": "us-bill-119-hr11635",
+  "title": "H.R. 11635: To establish grant programs for coordinated treatment of co-occurring mental health and substance use disorders for individuals affected by arrest, detention, or incarceration, and for other purposes.",
+  "source": "Congress.gov",
+  "source_url": "https://www.congress.gov/bill/119th-congress/house-bill/11635",
+  "date": "2026-12-31",
+  "type": "bill",
+  "jurisdiction": "Federal",
+  "status": "In committee",
+  "last_action": "Referred to the House Committee on the Judiciary.",
+  "domain_ids": [
+   "access-and-service-delivery"
+  ],
+  "system_ids": [
+   "courts-police-and-jails"
+  ],
+  "first_seen": "2027-01-01"
+ },
+ {
   "id": "us-bill-119-s3257",
   "title": "S. 3257: John A. Hauser Mental Health in Aviation Act",
   "source": "Congress.gov",
@@ -28,7 +46,7 @@
  },
  {
   "id": "us-bill-119-hr11615",
-  "title": "H.R. 11615: To support the behavioral needs of students and youth, invest in the school-based behavioral health workforce, and ensure access to mental health and substance use disorder benefits.",
+  "title": "H.R. 11615: Mental Health Matters Act",
   "source": "Congress.gov",
   "source_url": "https://www.congress.gov/bill/119th-congress/house-bill/11615",
   "date": "2026-12-24",
@@ -36,12 +54,8 @@
   "jurisdiction": "Federal",
   "status": "In committee",
   "last_action": "Referred to the House Committee on Education and Workforce.",
-  "domain_ids": [
-   "workforce"
-  ],
-  "system_ids": [
-   "children-and-schools"
-  ],
+  "domain_ids": [],
+  "system_ids": [],
   "first_seen": "2026-12-30"
  },
  {
