@@ -2,8 +2,8 @@
  "legiscan-al": {
   "ok": true,
   "note": null,
-  "last_try": "2027-01-01T10:22:37+00:00",
-  "last_ok": "2027-01-01T10:22:37+00:00",
+  "last_try": "2027-01-02T10:22:22+00:00",
+  "last_ok": "2027-01-02T10:22:22+00:00",
   "fails": 0,
   "read": "2027 Regular Session (2027): 0 bills read"
  },
@@ -11,24 +11,24 @@
   "ok": true,
   "note": null,
   "fails": 0,
-  "last_ok": "2027-01-01T10:22:37+00:00"
+  "last_ok": "2027-01-02T10:22:22+00:00"
  },
  "federal-register": {
   "ok": true,
   "note": null,
   "fails": 0,
-  "last_ok": "2027-01-01T10:22:37+00:00"
+  "last_ok": "2027-01-02T10:22:22+00:00"
  },
  "admh": {
   "ok": true,
   "note": null,
-  "last_ok": "2027-01-01T10:22:37+00:00",
+  "last_ok": "2027-01-02T10:22:22+00:00",
   "fails": 0
  },
  "alabama-reflector": {
   "ok": true,
   "note": null,
-  "last_ok": "2027-01-01T10:22:37+00:00",
+  "last_ok": "2027-01-02T10:22:22+00:00",
   "fails": 0
  }
 }
